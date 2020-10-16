@@ -34,7 +34,11 @@ this is a entity representing a operator in the organisation.  allows an adminis
 ## What is a 'single tenant application'?
 an application that only works in the home tenant
 
+
+
+
 ## What is a 'multi tenancy application'?
 an application that works for multiple tenants.  this would normally be in chorus with a licence and enterprise application.  the home tenant application registration is registered with the user tenant through various different methods eg: manual scripting, microsoft cloud app gallery, admin consent links etc.
+
 
 
