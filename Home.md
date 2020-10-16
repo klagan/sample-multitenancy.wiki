@@ -7,7 +7,7 @@ this refers to the physical application and best described with examples as defi
 eg: web app, web API, console application, native mobile application
 
 ## What is an 'application registration'?
-this refers to the "logical" application in the identity prodicer (IdP) - in this example this is Azure Active Directory.  It defines characteristics of the application that uses it. eg: single/multi tenant, logical resources it requires access to, name, homepage etc. It defines the "template"" of the application.
+this refers to the "logical" application in the identity provider (IdP) - in this example this is Azure Active Directory.  It defines characteristics of the application that uses it. eg: single/multi tenant, logical resources it requires access to, name, homepage etc. It defines the "template"" of the application.
 
 ## What is a 'service principal'?
 this refers to an "avatar" to the application registration. the application registration defines the "configuration" of a physical application. this comes into its own when we start talking about multi tenanted applications where each user tenant may want to control certain aspects of the configuration.
