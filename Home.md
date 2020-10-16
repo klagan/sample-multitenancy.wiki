@@ -34,11 +34,26 @@ this is a entity representing a operator in the organisation.  allows an adminis
 ## What is a 'single tenant application'?
 an application that only works in the home tenant
 
-
-
+<img src="./.images/single-tenant.jpg" width="700">
 
 ## What is a 'multi tenancy application'?
 an application that works for multiple tenants.  this would normally be in chorus with a licence and enterprise application.  the home tenant application registration is registered with the user tenant through various different methods eg: manual scripting, microsoft cloud app gallery, admin consent links etc.
 
+<img src="./.images/multi-tenant.jpg" width="700">
 
 
+## Summary
+
+Overall, the view of a multi tenanted technical view would be:
+
+In the diagram, we see that:
+- an application registration is stored in the `service provider` (home tenant) 
+- a physical application uses the registration details to be identified - and therefore managed - in AAD
+- the home tenant admin can manage access to the application (through code)
+- the application regsitration is registered in `client1` and `client2` (user tenants)
+- the user tenants can now access the instance in the `service providers` 
+- the admin of the user tenants can manage user access against their AAD
+
+> Keep in mind that `enterprise applications` are essentially `service principals`.  
+
+<img src="./.images/multi-tenancy-p1.png" width="1000">
