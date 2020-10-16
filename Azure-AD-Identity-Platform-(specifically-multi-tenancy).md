@@ -1,5 +1,3 @@
-# Azure AD Identity Platform (specifically multi-tenancy)
-
 Before I can explain how developed this solution to multi tenancy security in Azure, we need to understand some concepts:
 
 ## What is an 'application'?
